@@ -1,17 +1,19 @@
-# ATM Management System (C)
+# Library Management System (C)
 
-This is a simple ATM Management System developed using C language.
+This is a basic Library Management System implemented in C language.
 
 ## Features
-- Check account balance
-- Deposit money
-- Withdraw money
+- Add books
+- Display all books
+- Search books by ID
 
 ## Concepts Used
+- Structures
+- Arrays
 - Functions
-- Global variables
 - Switch case
-- Loops
 
-## Purpose
-This project demonstrates basic banking operations using C programming.
+## How to Run
+1. Compile the program using a C compiler
+2. Run the executable file
+
